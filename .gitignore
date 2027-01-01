@@ -1,0 +1,19 @@
+# Altium generated outputs
+*.IntLib
+/Project Outputs for Usman-Libraries/
+
+# Altium local history and backup archives
+**/History/
+*.LibPkg.Zip
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.orig
+*.log
+*.dmp
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
